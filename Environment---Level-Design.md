@@ -1,0 +1,11 @@
+### Verticality and Multi-option Traversal
+
+The levels in the game are going to focus heavily on verticality so we can fully utilize the grapple hook mechanic. There will be multiple paths through most levels, giving the user multiple ways to beat the game. Some will be more challenging and engaging than others. 
+
+### Enemy Placement
+
+Certain enemies are going to be placed in choke points throughout the levels, forcing the player to interact with them. The shooters will be placed on corners overlooking areas of the level, or in long hallways as to fully use their ranged capabilities. The dashers will be placed in areas with a high ceiling to entice the player to use the verticality to dodge their dashing attacks. The shielders are going to be placed in small corridors in order to force the player’s hand in attacking them.
+
+### Dynamic Lighting
+
+As the player progresses through the game, getting closer to the surface, natural light will start to seep into the environment, while the lower levels are only lit by the synthetic light. This will visually indicate player progress through the game.
