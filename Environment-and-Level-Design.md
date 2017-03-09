@@ -4,7 +4,7 @@ As the player progresses through the game, getting closer to the surface, natura
 
 ### Level Progression
 
-There will be multiple levels in the game, progressively getting harder and harder as you make your way up the complex.
+There will be multiple levels in the game, which will progressively get harder and harder as you make your way up the complex.
 
 ### Verticality and Multi-option Traversal
 
