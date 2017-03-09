@@ -6,3 +6,5 @@ The game will be developed for PC, Mac, and Linux systems. The UI will be design
 
 The user will be able to control the player’s movement, by using the W, A, S, and D keys. The W key will be used to jump, A key to move towards the left, S key to go down, and D key to move towards the right. The player’s grapple hook will be controlled by the computer’s mouse or touchpad. To select a position to hook, the user will hold down the Left Click button. Then, upon the release of the Left Click button, the grapple hook will be launched and then connected to the chosen position.
 
+
+![](https://github.com/bbord22/CSC4263-ART4240/blob/master/Presentation%20Slides/Storyboard_3.jpg)
