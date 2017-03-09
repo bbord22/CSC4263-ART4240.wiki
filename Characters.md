@@ -1,6 +1,6 @@
 **Protagonist/Player**  
  *  Subject T  
-* This is the playable character. "T" will have basic movement capabilities; running, jumping, and wall jumping in addition to a bionic arm that acts as a grapple hook. Controls of the movement will be described on the UI and Controls page of the wiki. When faced with an enemy "T"'s only form of attack is to jump on his enemies head (Mario Style). If the player comes in contact with an enemy a life will be taken and the player will have to start the level over.
+* This is the playable character. "T" will have basic movement capabilities; running, jumping, and wall jumping in addition to a bionic arm that acts as a grapple hook. Controls of the movement will be described on the UI and Controls page of the wiki. When faced with an enemy "T"'s only form of attack besides jumping on them, is the bionic arm. If the player comes in contact with an enemy a life will be taken and the player will have to start the level over. Combat and the life system go more in depth on the Gameplay wiki page.
 
 
 **Enemies (Automated Defenses)**  
