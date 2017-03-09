@@ -13,3 +13,5 @@ The levels in the game are going to focus heavily on verticality so we can fully
 ### Enemy Placement
 
 Certain [enemies] (https://github.com/bbord22/CSC4263-ART4240/wiki/Characters) are going to be placed in choke points throughout the levels, forcing the player to interact with them. The [shooters] (https://github.com/bbord22/CSC4263-ART4240/wiki/Characters) will be placed on corners overlooking areas of the level, or in long hallways as to fully use their ranged capabilities. The [dashers] (https://github.com/bbord22/CSC4263-ART4240/wiki/Characters) will be placed in areas with a high ceiling to entice the player to use the verticality to dodge their dashing attacks. The [tanks] (https://github.com/bbord22/CSC4263-ART4240/wiki/Characters) are going to be placed in small corridors in order to force the player’s hand in attacking them.
+
+![](CSC4263-ART4240/Presentation Slides/Storyboard_2.jpg)
