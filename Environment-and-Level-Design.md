@@ -8,7 +8,7 @@ There will be multiple levels in the game, progressively getting harder and hard
 
 ### Verticality and Multi-option Traversal
 
-The levels in the game are going to focus heavily on verticality so we can fully utilize the grapple hook mechanic. There will be multiple paths through most levels, giving the user multiple ways to beat the game. Some will be more challenging and engaging than others. 
+The levels in the game are going to focus heavily on verticality so we can fully utilize the [grapple hook](https://github.com/bbord22/CSC4263-ART4240/wiki/Gameplay) mechanic. There will be multiple paths through most levels, giving the user multiple ways to beat the game. Some will be more challenging and engaging than others. 
 
 ### Enemy Placement
 
