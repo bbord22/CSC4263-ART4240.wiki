@@ -1,6 +1,6 @@
 ### Dynamic Lighting
 
-As the player progresses through the game, getting closer to the surface, natural light will start to seep into the environment, while the lower levels are only lit by the synthetic light. This will visually indicate player progress through the game.
+As the player progresses through the game, getting closer to the surface, natural light will start to seep into the environment, while the lower levels are only lit by the synthetic light. This will visually indicate player progress through the game. This will be explained more in depth on the [Art] (https://github.com/bbord22/CSC4263-ART4240/wiki/art) page.
 
 ### Level Progression
 
