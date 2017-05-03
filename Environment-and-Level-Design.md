@@ -4,7 +4,9 @@ As the player progresses through the game, getting closer to the surface, natura
 
 ### Level Progression
 
-There will be multiple levels in the game, which will progressively get harder and harder as you make your way up the complex.
+In the future there will be multiple levels in the game, which will progressively get harder and harder as you make your way up the complex. 
+
+Level 1 was developed using a custom made unity ui addition called tilemapper. It allowed us to drag and drop tiles and textures for background and platforms in a grid cell by cell. This gave the game its retro appeal and mario maker syle level design.
 
 ### Verticality and Multi-option Traversal
 
