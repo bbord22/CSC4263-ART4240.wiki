@@ -4,7 +4,7 @@ Steampunk Commando is developed for PC, Mac, and Linux systems. The UI is design
 
 ### Controls
 
-The user is able to control the player’s movement, by using the spacebar, along with the W, A, and D keys. The spacebar and W key is used to jump, A key to move towards the left, and D key to move towards the right. The player’s grapple hook is controlled by the computer’s mouse or touchpad. To select a position to hook, the user has to click the Left Click button. Then, upon the release of the Left Click button, the grapple hook detaches from the position. If the user wants to reel in, he or she has to hold down the Right Click button and then the player will begin to move towards the position.
+The user is able to control the player’s movement, by using the spacebar, along with the W, A, and D keys. The spacebar and W key is used to jump, A key to move towards the left, and D key to move towards the right. The player’s grapple hook is controlled by the computer’s mouse or touchpad. To select a position to hook, the user has to click the Left Click button. Then, upon the release of the Left Click button, the grapple hook detaches from the position. If the user wants to reel in, he or she has to hold down the Right Click button and then the player will begin to move towards the position. If the user wants to pause the game, it can be done by pressing the P key. Once this happens, a Pause panel is displayed with Resume and Main Menu buttons.
 
 
 ![](https://github.com/bbord22/CSC4263-ART4240/blob/master/Presentation%20Slides/Storyboard_3.jpg)
