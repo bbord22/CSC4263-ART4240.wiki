@@ -6,10 +6,10 @@ Level 1 was developed using a custom made unity ui addition called tilemapper. I
 
 ### Verticality and Multi-option Traversal
 
-The levels in the game are going to focus heavily on verticality so we can fully utilize the [grapple hook](https://github.com/bbord22/CSC4263-ART4240/wiki/Gameplay) mechanic. There will be multiple paths through most levels, giving the user multiple ways to beat the game. Some will be more challenging and engaging than others. 
+The first level focuses heavily on verticality so we can fully utilize the [grapple hook](https://github.com/bbord22/CSC4263-ART4240/wiki/Gameplay) mechanic. There are multiple paths through the level, giving the user multiple ways to beat the game. Some are more challenging and engaging than others. 
 
 ### Enemy Placement
 
-Certain [enemies] (https://github.com/bbord22/CSC4263-ART4240/wiki/Characters) are going to be placed in choke points throughout the levels, forcing the player to interact with them. The [shooters] (https://github.com/bbord22/CSC4263-ART4240/wiki/Characters) will be placed on corners overlooking areas of the level, or in long hallways as to fully use their ranged capabilities. The [dashers] (https://github.com/bbord22/CSC4263-ART4240/wiki/Characters) will be placed in areas with a high ceiling to entice the player to use the verticality to dodge their dashing attacks. The [tanks] (https://github.com/bbord22/CSC4263-ART4240/wiki/Characters) are going to be placed in small corridors in order to force the player’s hand in attacking them.
+Certain [enemies] (https://github.com/bbord22/CSC4263-ART4240/wiki/Characters) are placed in choke points throughout the levels, forcing the player to interact with them. The [shooters] (https://github.com/bbord22/CSC4263-ART4240/wiki/Characters) are placed on corners overlooking areas of the level, or in long hallways as to fully use their ranged capabilities. The [dashers] (https://github.com/bbord22/CSC4263-ART4240/wiki/Characters) are placed in areas with a high ceiling to entice the player to use the verticality to dodge their dashing attacks. The [tanks] (https://github.com/bbord22/CSC4263-ART4240/wiki/Characters) are going to be placed in small corridors in order to force the player’s hand in attacking them once implemented.
 
 ![](https://github.com/bbord22/CSC4263-ART4240/blob/master/Presentation%20Slides/Storyboard_2.jpg)
