@@ -1,13 +1,10 @@
-###Protagonist/Player
-###Subject T  
+## Protagonist/Player
+### Subject T  
 Subject T is the playable character. He has basic movement capabilities: running, jumping, and wall jumping, in addition to a bionic arm that acts as a grapple hook. Movement controls are described in the background of the level and Controls page of the wiki. When faced with an enemy, Subject T has no attacks. His only choice is to out maneuver them. If the player comes in contact with an enemy, the player dies and has to start the level over. Combat and the life system are explained in more depth on the [Gameplay] (https://github.com/bbord22/CSC4263-ART4240/wiki/gameplay) wiki page.
 
-###Enemies (Automated Defenses)
-##Dasher  
-The Dasher is a simple enemy type. One hit will defeat this enemy (Mario style jump kill). The Dasher walks around aimlessly until player character crosses a threshold. Then, the Dasher will aggressively move towards the player. If contact is made between the player and the Dasher (besides landing on their head), the player will take damage. The Dasher has one ability besides walking, dashing. A dash will be an attack/movement ability that will trans locate the enemy in a fixed distance within the direction that it was facing. During the dash, the Dasher will be immune to damage, and anything (including the player) that comes into contact with it, during the translocation, will be damaged. If a walking Dasher comes into contact with a wall or cliff edge, it will about face and begin its walk cycle in the opposite direction.
+## Enemies (Automated Defenses)
+### Dasher  
+The Dasher is a simple enemy type. The Dasher walks back and forth until player character enters an aggro range. Then, the Dasher aggressively moves towards the player. If contact is made between the player and the Dasher, the player dies. The Dasher has one ability besides walking, dashing. A dash is an attack/movement ability that adds a force to the enemy in the direction that it is facing. If a walking Dasher comes into contact with a wall or cliff edge, it will about face and begin its walk cycle in the opposite direction.
 
-##Shooter 
-The shooter is a simple enemy type. One hit will defeat this enemy (Mario style jump kill). It can walk around looking for the player or be posted in a stationary position. If contact is made between the player and the Shooter (besides landing on their head), the player will take damage. If the player crosses the aggro threshold, the Shooter will begin to attack. The Shooter has one ability besides walking, shooting. The shooter will fire projectiles towards the player’s current position, and if the player comes in contact with these projectiles, the player will take take damage. If a shooter has a walk cycle and comes in contact with a wall or cliff edge, it will about face and begin its walk cycle in the opposite direction.
-
-##Tank  
-The Tank is a difficult enemy type. It is immune to damage when it uses its shield but requires only one hit without the shield. The Tank can walk around looking for the player. It is a very large enemy and it will only have the ability to walk. The Tank cannot be jumped on while it has a shield. The player must first grapple the Tank’s shield away, before being able to kill it. If the tank comes into contact with a wall or cliff edge during its walk cycle, it will about face and begin walking in the opposite direction.
+### Shooter 
+The shooter is a simple enemy type. It moves back and forth until the player enters an aggro range. Then, the shooter stops. If contact is made between the player and the Shooter, the player will die. If the player crosses the aggro threshold, the Shooter will begin to attack. The Shooter has one ability besides walking, shooting. The shooter fires projectiles towards the player’s current position, and if the player comes in contact with these projectiles, the player dies. If a shooter has a walk cycle and comes in contact with a wall or cliff edge, it will about face and begin its walk cycle in the opposite direction. 
