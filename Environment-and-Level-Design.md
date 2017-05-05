@@ -7,7 +7,7 @@ The first level focuses heavily on verticality so we can fully utilize the [grap
 
 
 ### Enemy Placement
-Certain [enemies](https://github.com/bbord22/CSC4263-ART4240/wiki/Characters) are placed in choke points throughout the levels, forcing the player to interact with them. The [shooters](https://github.com/bbord22/CSC4263-ART4240/wiki/Characters) are placed on corners overlooking areas of the level, or in long hallways as to fully use their ranged capabilities. The [dashers](https://github.com/bbord22/CSC4263-ART4240/wiki/Characters) are placed in areas with a high ceiling to entice the player to use the verticality to dodge their dashing attacks. A future enemy type, [tank](https://github.com/bbord22/CSC4263-ART4240/wiki/Characters), is going to be placed in small corridors in order to force the player’s hand in attacking them once implemented.
+Certain [enemies](https://github.com/bbord22/CSC4263-ART4240/wiki/Characters) are placed in choke points throughout the levels, forcing the player to interact with them. The [shooters](https://github.com/bbord22/CSC4263-ART4240/wiki/Characters) are placed on corners overlooking areas of the level, or in long hallways as to fully use their ranged capabilities. The [dashers](https://github.com/bbord22/CSC4263-ART4240/wiki/Characters) are placed in areas with a high ceiling to entice the player to use the verticality to dodge their dashing attacks. The [tank](https://github.com/bbord22/CSC4263-ART4240/wiki/Characters) enemy type, which will be added to the game at a later time, is going to be placed in small corridors in order to force the player’s hand in attacking them once implemented.
 
 
 ![](https://github.com/bbord22/CSC4263-ART4240/blob/master/Presentation%20Slides/Storyboard_2.jpg)
