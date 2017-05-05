@@ -2,7 +2,7 @@
 
 
 ### Future Implementations
-A lighting feature and unique level sprites for new levels will be completed at a later time.
+A lighting feature, more enemy types, and unique level sprites for new levels will be added to the game at a later time.
 
 
 ### Storyboards
