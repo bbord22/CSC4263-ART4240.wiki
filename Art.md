@@ -1,5 +1,5 @@
 ### 16-bit Visuals
-The game's art will consist of a traditional 16-bit art style. We feel that going with this style will assist in our goal of remaining simple and sleek, while allowing most of the focus to be on the gameplay itself.
+The game's art consists of a traditional 16-bit art style. We feel that this style assists in our goal of remaining simple and sleek, while allowing most of the focus to be on the gameplay itself.
 
 ### Aesthetic
 The art aesthetic for this game is best described as a fusion of steampunk and a post-human art deco motif set within the ruins of a sinister industrial context. Steampunk, as it is used here, refers to the genre of science fiction in which humanity has continued to innovate using steam-powered machinery as the primary power source. Art deco, as it is used here, refers to the artistic style that first emerged in france in the pre-WW1 years. One can expect to see clockwork-esque mechanisms scattered throughout the environment, a rust and metallic color pallet with corroded metal, the glow of fires and hot metal, and geometrically inspired, ornate fixtures. Game elements will be heavily stylized to reflect the art-deco Aesthetic.
