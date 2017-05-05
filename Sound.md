@@ -1,7 +1,7 @@
 ### Music Style
+The music for Steampunk Commando goes hand in hand with its 16-bit art style. The classic synthesizer music that was used in the 80's and 90's is a perfect fit for the game's soundtrack. The tone of the game's music must match the tone of its environment, which is dark and unsettling. Therefore, since Steampunk Commando is a speed-runner game, we decided to use a tempo that is fast and filled with adrenaline in hopes of making the players feel truly in danger.
 
-The music for our game will go hand in hand with our 16-bit art style. The classic synthesizer music that was used in the 80's and 90's would be a perfect fit for our soundtrack. However, the tone of the music must match the tone of the environment, which is dark and unsettling. Therefore, as a speed-run game, the tempo should be fast and filled with adrenaline to make the player feel truly in danger.
-
-Original tracks and sounds include the title screen (Murky Water), Level 1 (Battle Ensues), wallsliding, 
+### Tracks in Use
+The original tracks and sounds that are currently being used include: _Murky Water_ on the Main Menu, _Battle Ensues_ for Level 1, and wallsliding. 
 
 Public tracks and sounds death screen (Funeral), Running (freeSound.com), Gunshot (freeSound.com), Dasher Patrol (freeSound.com)  
