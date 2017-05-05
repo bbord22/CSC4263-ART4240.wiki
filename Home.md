@@ -1,6 +1,9 @@
-#Steampunk Commando (working title)
+## Steampunk Commando
 
-###Lighting features are to be implemented in the future. Unique level sprites for future levels are another task we hope to complete.
+
+### Future Implementations
+A lighting feature and unique level sprites for new levels will be completed at a later time.
+
 
 
 ### Storyboards
