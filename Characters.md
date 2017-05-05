@@ -1,6 +1,6 @@
 ## Protagonist/Player
 ### Subject T  
-Subject T is the playable character. He has basic movement capabilities: running, jumping, and wall jumping, in addition to a bionic arm that acts as a grapple hook. Movement controls are described on the [UI and Controls](https://github.com/bbord22/CSC4263-ART4240/wiki/UI-and-Controls) page. When faced with an enemy, Subject T has no attacks. His only choice is to out maneuver them. If the player comes in contact with an enemy, the player dies and has to start the level over. Combat and the life system are explained in more depth on the [Gameplay](https://github.com/bbord22/CSC4263-ART4240/wiki/gameplay) page.
+Subject T is the playable character. He has basic movement capabilities: running, jumping, and wall jumping, in addition to a bionic arm that acts as a grapple hook. Movement controls are described on the [UI and Controls](https://github.com/bbord22/CSC4263-ART4240/wiki/UI-and-Controls) page. When faced with an enemy, Subject T has no attacks so his only choice is to out maneuver them. If the player comes in contact with an enemy, the player dies and has to start the level over. Combat and the life system are explained in more depth on the [Gameplay](https://github.com/bbord22/CSC4263-ART4240/wiki/gameplay) page.
 
 ## Enemies (Automated Defenses)
 ### Dasher  
